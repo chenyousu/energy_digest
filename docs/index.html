@@ -823,7 +823,7 @@
             <!-- Tab Navigation -->
             <div class="tab-nav">
                 <button class="tab-btn active" onclick="switchTab('daily')">
-                    Daily Digests<span class="tab-count">411</span>
+                    Daily Digests<span class="tab-count">412</span>
                 </button>
                 <button class="tab-btn" onclick="switchTab('weekly')">
                     Weekly Summaries<span class="tab-count">55</span>
@@ -842,12 +842,42 @@
                             <span class="date-filter-label">Jump to date:</span>
                             <input type="date" id="dateInput" class="date-input">
                         </div>
-                        <div class="archive-count" id="digestCount">411 digests</div>
+                        <div class="archive-count" id="digestCount">412 digests</div>
                     </div>
                 </div>
 
                 <div class="months-container">
-                <div class="month-section " data-month="2026-12">
+                <div class="month-section " data-month="2027-01">
+                    <div class="month-header" onclick="toggleMonth('2027-01')">
+                        <div class="month-header-left">
+                            <span class="month-title">January 2027</span>
+                            <span class="month-count">1 digest</span>
+                        </div>
+                        <span class="month-toggle">▼</span>
+                    </div>
+                    <div class="month-content">
+                        <a href="energy_digest_2027-01-01.html" class="summary-card" data-date="january 01, 2027" data-day="friday">
+                            <div class="card-header">
+                                <div class="card-date">
+                                    <div class="card-date-main">January 01, 2027</div>
+                                    <div class="card-date-day">Friday</div>
+                                </div>
+                                <span class="latest-badge">Latest</span>
+                            </div>
+                            <div class="card-stats">
+                                <div class="card-stat">
+                                    <span class="card-stat-number">10</span>
+                                    <span class="card-stat-label">News</span>
+                                </div>
+                                <div class="card-stat">
+                                    <span class="card-stat-number">6</span>
+                                    <span class="card-stat-label">Research</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="month-section collapsed" data-month="2026-12">
                     <div class="month-header" onclick="toggleMonth('2026-12')">
                         <div class="month-header-left">
                             <span class="month-title">December 2026</span>
@@ -862,7 +892,7 @@
                                     <div class="card-date-main">December 31, 2026</div>
                                     <div class="card-date-day">Thursday</div>
                                 </div>
-                                <span class="latest-badge">Latest</span>
+                                
                             </div>
                             <div class="card-stats">
                                 <div class="card-stat">
@@ -9103,7 +9133,7 @@
 
         <footer>
             <p>Published by Energy Digest</p>
-            <p style="margin-top: 10px;">Last updated: December 31, 2026 at 08:02 AM</p>
+            <p style="margin-top: 10px;">Last updated: January 01, 2027 at 08:02 AM</p>
             <div style="margin-top: 20px; padding-top: 20px; border-top: 1px solid #e0e0e0;">
                 <p style="margin: 5px 0;">
                     Email: <a href="mailto:feedback@energydigest.io" style="color: #2b6cb0; text-decoration: none;">feedback@energydigest.io</a>
